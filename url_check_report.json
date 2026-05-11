@@ -1,0 +1,182 @@
+{
+  "url": "http://localhost:41756",
+  "startedAt": 1774072379018,
+  "finishedAt": 1774072397263,
+  "errors": {
+    "js": [
+      {
+        "type": "console",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found) {\"url\":\"http://localhost:41756/vite.svg?__aidp_probe=1774072392753\",\"lineNumber\":0,\"columnNumber\":0}",
+        "timestamp": 1774072392759,
+        "severity": "error",
+        "phase": "init"
+      }
+    ],
+    "network": [
+      {
+        "url": "http://localhost:41756/vite.svg?__aidp_probe=1774072392753",
+        "type": "image",
+        "method": "GET",
+        "status": 404,
+        "ok": false,
+        "from": "network"
+      }
+    ],
+    "images": []
+  },
+  "styleAudit": {
+    "rate": 0,
+    "unuseClasses": [],
+    "unuseCount": 0,
+    "definedCount": 178,
+    "scannedElementCount": 100,
+    "inaccessibleStyleSheets": 0
+  },
+  "perfTags": [
+    {
+      "name": "lcp",
+      "value": 1837.3333333333333,
+      "unit": "ms",
+      "source": "performance",
+      "category": "good"
+    },
+    {
+      "name": "cls",
+      "value": 0,
+      "unit": "unitless",
+      "source": "performance",
+      "category": "good"
+    },
+    {
+      "name": "fcp",
+      "value": 234.66666666666666,
+      "unit": "ms",
+      "source": "performance",
+      "category": "good"
+    },
+    {
+      "name": "ttfb",
+      "value": 9,
+      "unit": "ms",
+      "source": "performance",
+      "category": "good"
+    }
+  ],
+  "perfProfiles": [
+    {
+      "profile": "unthrottled",
+      "tags": [
+        {
+          "name": "lcp",
+          "value": 1837.3333333333333,
+          "unit": "ms",
+          "source": "performance",
+          "category": "good"
+        },
+        {
+          "name": "cls",
+          "value": 0,
+          "unit": "unitless",
+          "source": "performance",
+          "category": "good"
+        },
+        {
+          "name": "fcp",
+          "value": 234.66666666666666,
+          "unit": "ms",
+          "source": "performance",
+          "category": "good"
+        },
+        {
+          "name": "ttfb",
+          "value": 9,
+          "unit": "ms",
+          "source": "performance",
+          "category": "good"
+        }
+      ]
+    },
+    {
+      "profile": "4g",
+      "tags": [
+        {
+          "name": "lcp",
+          "value": 2658.6666666666665,
+          "unit": "ms",
+          "source": "performance",
+          "category": "needs_improvement"
+        },
+        {
+          "name": "cls",
+          "value": 0,
+          "unit": "unitless",
+          "source": "performance",
+          "category": "good"
+        },
+        {
+          "name": "fcp",
+          "value": 1321.3333333333333,
+          "unit": "ms",
+          "source": "performance",
+          "category": "good"
+        },
+        {
+          "name": "ttfb",
+          "value": 6.366666667163372,
+          "unit": "ms",
+          "source": "performance",
+          "category": "good"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "jsErrorCount": 1,
+    "failedStaticResources": 1,
+    "firstScreenIssues": 0,
+    "styleMismatchRate": 0,
+    "styleMismatchCount": 0,
+    "styleDefinedCount": 178,
+    "styleMismatchClasses": [],
+    "styleAcceptable": true,
+    "performance": {
+      "unthrottled": {
+        "lcp": {
+          "value": 1837.3333333333333,
+          "category": "good"
+        },
+        "cls": {
+          "value": 0,
+          "category": "good"
+        },
+        "fcp": {
+          "value": 234.66666666666666,
+          "category": "good"
+        },
+        "ttfb": {
+          "value": 9,
+          "category": "good"
+        }
+      },
+      "4g": {
+        "lcp": {
+          "value": 2658.6666666666665,
+          "category": "needs_improvement"
+        },
+        "cls": {
+          "value": 0,
+          "category": "good"
+        },
+        "fcp": {
+          "value": 1321.3333333333333,
+          "category": "good"
+        },
+        "ttfb": {
+          "value": 6.366666667163372,
+          "category": "good"
+        }
+      }
+    },
+    "finalScore": 80
+  }
+}
